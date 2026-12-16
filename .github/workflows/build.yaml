@@ -294,8 +294,6 @@ jobs:
           DISABLE_VNCDOTOOL: 1
           DISABLE_OCR: 1
           DISABLE_PYTORCH: 1
-          # TODO: drag/drop and in particular drop has problems on on Windows
-          DISABLE_DRAG: 1
 
   testing-macos:
     name: Testing on macos
@@ -335,5 +333,5 @@ jobs:
           DISABLE_VNCDOTOOL: 1
           DISABLE_OCR: 1
           DISABLE_PYTORCH: 1
-          # TODO: drag/drop both have problems on on macOS
+          # TODO: drag/drop both have problems on macOS
           DISABLE_DRAG: 1
